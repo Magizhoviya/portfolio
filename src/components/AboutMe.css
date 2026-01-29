@@ -1,0 +1,48 @@
+/* Container for center alignment and background */
+.about-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #fff0f5; /* Soft pastel pink background */
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Card styling */
+.about-card {
+  background-color: #ffffff; /* White card */
+  border-radius: 20px;
+  padding: 50px; /* Increased padding */
+  max-width: 950px; /* Increased max width */
+  min-width: 900px; /* Optional: prevents it from shrinking too much */
+  width: 90%; /* Makes it responsive */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+
+/* Header with icon */
+.about-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.about-header h2 {
+  font-size: 24px;
+  font-weight: bold;
+  color: #111827;
+  margin-left: 10px;
+}
+
+.about-icon {
+  font-size: 24px;
+  color: #7c3aed; /* Purple icon */
+}
+
+/* Paragraph styling */
+.about-card p {
+  color: #4b5563;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
