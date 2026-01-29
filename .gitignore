@@ -9,8 +9,9 @@ lerna-debug.log*
 
 node_modules/
 .env
-/dist
-/build
+client/node_modules/
+server/node_modules/
+
 
 
 # Editor directories and files
